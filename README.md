@@ -79,7 +79,7 @@ const ashwin = {
 
 ### Backend Development
 
-<img height="50" width="50" src="https://img.icons8.com/color/48/c-sharp-logo.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/node.js.png"/>
+<img height="50" width="50" src="https://img.icons8.com/color/48/c-sharp-logo.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/node.js-logo.png"/>
 
 ### Database
 
