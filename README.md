@@ -1,6 +1,7 @@
 # 👋 Hi there, I'm Ashwin Elumalai
 
-### Full Stack Developer | ADO .NET | ASP .NET | SQL | Cloud & DevOps Enthusiast
+### .NET DEVELOPMENT | FULL-STACK ENGINEERING | SOFTWARE SOLUTIONS
+1 Year Trainee Experience | 50+ Projects | 2 Internships | 2nd Place – Hackathon(internal)
 
 <img align="right" width="350" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Floating Code Syntax Grid"/>
 
@@ -78,7 +79,7 @@ const ashwin = {
 
 ### Backend Development
 
-<img height="50" width="50" src="https://img.icons8.com/color/48/c-sharp-logo.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/python.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/nodejs.png"/>
+<img height="50" width="50" src="https://img.icons8.com/color/48/c-sharp-logo.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/react.js.png"/>
 
 ### Database
 
