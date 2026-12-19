@@ -79,7 +79,7 @@ const ashwin = {
 
 ### Backend Development
 
-<img height="50" width="50" src="https://img.icons8.com/color/48/c-sharp-logo.png"/> ![ASP.NET](https://commons.wikimedia.org/wiki/Special:Redirect/file/ASPNET_logo.png)>
+<img height="50" width="50" src="https://img.icons8.com/color/48/c-sharp-logo.png"/> <img height="50" width="50" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/ASPNET_logo.png"/>
 
 ### Database
 
